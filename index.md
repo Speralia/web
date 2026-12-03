@@ -1,7 +1,7 @@
 ---
-title: SPERALIA
+title: Speralia
 ---
 
-# SPERALIA
+# Speralia
 
 - [Política de privacidad](privacidad/)
