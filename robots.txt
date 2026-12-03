@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://speralia.com/sitemap.xml

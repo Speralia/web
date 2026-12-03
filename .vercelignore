@@ -1,0 +1,5 @@
+.git
+.env*
+_config.yml
+CNAME
+*.md

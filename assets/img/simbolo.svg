@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 200 200" role="img" aria-label="Símbolo de Speralia: semilla con un camino en forma de S que termina en luz">
+  <path d="M100 182 C 60 172 48 128 62 94 C 72 70 88 56 100 44 C 112 56 128 70 138 94 C 152 128 140 172 100 182 Z" fill="none" stroke="#365B48" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M84 160 C 120 150 122 128 100 118 C 78 108 80 86 110 76" fill="none" stroke="#D6B66E" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="112" cy="61" r="8" fill="#D6B66E"/>
+</svg>
