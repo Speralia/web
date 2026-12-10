@@ -47,6 +47,20 @@ section{padding:96px 0}
 .trailer{margin:40px auto 0;max-width:960px}
 .trailer video{display:block;width:100%;height:auto;border-radius:24px;box-shadow:0 20px 48px rgba(var(--sombra),.28);background:var(--bosque)}
 .lista p{max-width:34em;margin:24px auto 32px;font-size:1.2rem}
+.botones{display:flex;flex-wrap:wrap;gap:12px}
+.boton.claro{background:transparent;color:var(--bosque);box-shadow:inset 0 0 0 2px var(--bosque)}
+.boton.claro:hover{box-shadow:inset 0 0 0 2px var(--bosque),0 8px 20px rgba(var(--sombra),.15)}
+/* Beta: dos tarjetas, iPhone/iPad y Android */
+.beta-intro{max-width:36em;margin:24px auto 0;font-size:1.2rem}
+.tarjetas{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin:48px auto 0;max-width:900px;text-align:left}
+.tarjeta{background:#FBF6EC;border-radius:28px;padding:32px;box-shadow:0 14px 36px rgba(var(--sombra),.16);display:flex;flex-direction:column;gap:12px}
+.tarjeta h3{font-family:Alegreya,Georgia,serif;font-size:1.7rem;margin:0;line-height:1.15}
+.tarjeta .req{font-size:1rem;opacity:.8}
+.tarjeta ol{margin:4px 0 8px;padding-left:1.3em}
+.tarjeta li{margin:6px 0}
+.tarjeta .boton{text-align:center}
+.texto-largo .tarjetas{margin-top:32px}
+.texto-largo .beta-intro{margin:24px 0 0}
 footer{padding:40px 0 56px;font-size:1rem}
 footer .envoltura{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;justify-content:space-between}
 footer nav{display:flex;gap:24px}
@@ -58,6 +72,7 @@ footer nav{display:flex;gap:24px}
   .logo{position:absolute;top:-56vw;margin:16px 0 0;background:rgba(243,235,221,.9);padding:6px 14px 6px 8px;border-radius:999px}
   .logo img{width:36px;height:36px}.logo span{font-size:1.4rem}
   .bloque{grid-template-columns:1fr;gap:32px}
+  .tarjetas{grid-template-columns:1fr;gap:24px}.tarjeta{padding:24px}
   .bloque:nth-child(even) .figura{order:0}
   section{padding:64px 0}.bloque+.bloque{margin-top:72px}
 }
